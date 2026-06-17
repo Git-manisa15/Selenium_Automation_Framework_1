@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-01T00:06:29 IST" name="Suite" finished-at="2026-06-01T00:07:01 IST" duration-ms="31353">
+    <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" name="submitOrder" class="MyAutomatedProject.Tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-06-01T00:06:29 IST" name="Error Validation" finished-at="2026-06-01T00:06:29 IST" duration-ms="7">
+    </test> <!-- Error Validation -->
+    <test started-at="2026-06-01T00:06:29 IST" name="Submit Order Test" finished-at="2026-06-01T00:07:01 IST" duration-ms="31353">
+      <class name="MyAutomatedProject.Tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:06:30 IST" name="launchApplication" finished-at="2026-06-01T00:06:32 IST" duration-ms="1955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:06:32 IST" name="submitOrder" data-provider="getData" finished-at="2026-06-01T00:06:45 IST" duration-ms="13323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Maven@12, email=manisabehera19@gmail.com, products=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:06:45 IST" name="tearDown" finished-at="2026-06-01T00:06:45 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:06:45 IST" name="launchApplication" finished-at="2026-06-01T00:06:48 IST" duration-ms="2456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:06:48 IST" name="submitOrder" data-provider="getData" finished-at="2026-06-01T00:07:01 IST" duration-ms="13159" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Maven@12, email=mbehera241@gmail.com, products=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:MyAutomatedProject.Tests.SubmitOrderTest@6ac13091]" started-at="2026-06-01T00:07:01 IST" name="tearDown" finished-at="2026-06-01T00:07:01 IST" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- MyAutomatedProject.Tests.SubmitOrderTest -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
