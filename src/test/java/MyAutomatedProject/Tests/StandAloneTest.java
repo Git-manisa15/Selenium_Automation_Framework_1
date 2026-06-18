@@ -23,6 +23,7 @@ public class StandAloneTest {
 
 	public static void main(String[] args) throws InterruptedException {
 		// Quick manual test: login, add product to cart, checkout and assert
+//check
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		driver.manage().window().maximize();
